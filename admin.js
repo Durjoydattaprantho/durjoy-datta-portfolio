@@ -323,7 +323,6 @@ function renderFormFields(type, data = {}) {
                 <textarea id="description" rows="3" required>${data.description || ''}</textarea>
             </div>
         `;
-        `;
     } else if (type === 'academic') {
         formFields.innerHTML = `
             <div class="form-group">

@@ -10,12 +10,16 @@ const firebaseConfig = {
 };
 
 // Initialize Firebase
+const dbStatusIndicator = document.getElementById('db-status-indicator');
 if (firebaseConfig.apiKey !== "YOUR_API_KEY") {
     firebase.initializeApp(firebaseConfig);
     const db = firebase.firestore();
     loadData(db);
 } else {
     console.warn("Firebase not configured. Using static fallback data.");
+    if (dbStatusIndicator) {
+        dbStatusIndicator.innerHTML = '<i class="fas fa-check-circle" style="font-size:0.7rem;"></i> STATIC MODE';
+    }
 }
 
 // --- Connectivity Check System ---
@@ -79,11 +83,11 @@ async function loadData(db) {
 
         if (settings) {
             // Visibility Toggles
-            if (settings.showAbout === false) document.getElementById('about').style.display = 'none';
-            if (settings.showSkills === false) document.getElementById('skills').style.display = 'none';
-            if (settings.showProjects === false) document.getElementById('projects').style.display = 'none';
-            if (settings.showCerts === false) document.getElementById('certifications').style.display = 'none';
-            if (settings.showGoals === false) document.getElementById('future-goals').style.display = 'none';
+            if (settings.showAbout === false) document.getElementById('about')?.style && (document.getElementById('about').style.display = 'none');
+            if (settings.showSkills === false) document.getElementById('skills')?.style && (document.getElementById('skills').style.display = 'none');
+            if (settings.showProjects === false) document.getElementById('projects')?.style && (document.getElementById('projects').style.display = 'none');
+            if (settings.showCerts === false) document.getElementById('certifications')?.style && (document.getElementById('certifications').style.display = 'none');
+            if (settings.showGoals === false) document.getElementById('goals')?.style && (document.getElementById('goals').style.display = 'none');
 
             // social Links Update (Update all matching links in footer/nav)
             if (settings.githubUrl) {
@@ -287,8 +291,14 @@ async function loadData(db) {
 
             renderCerts();
         }
+        if (dbStatusIndicator) {
+            dbStatusIndicator.innerHTML = '<i class="fas fa-check-circle" style="font-size:0.7rem;"></i> LIVE SYNCED';
+        }
     } catch (error) {
         console.error("Error loading data from Firebase:", error);
+        if (dbStatusIndicator) {
+            dbStatusIndicator.innerHTML = '<i class="fas fa-exclamation-circle" style="font-size:0.7rem;"></i> OFFLINE MODE';
+        }
     }
 }
 

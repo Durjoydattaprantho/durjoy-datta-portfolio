@@ -436,6 +436,26 @@ section h2 {
     margin-bottom: 1.5rem;
 }
 
+.skill-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.skill-icons i,
+.skill-icons svg {
+    margin-bottom: 0;
+}
+
+.skill-icons svg {
+    width: 3.5rem;
+    height: 3.5rem;
+    color: var(--primary);
+    fill: currentColor;
+}
+
 /* Projects */
 .projects-grid {
     display: grid;
@@ -461,6 +481,33 @@ section h2 {
 .project-info {
     padding: 2rem;
     position: relative;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 10px;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.project-link:hover {
+    background: var(--primary);
+    color: #0f172a;
 }
 
 .status-badge {

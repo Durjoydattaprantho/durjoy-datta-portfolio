@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Durjoy Datta | CSE Portfolio</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -47,7 +47,7 @@
 
         <div class="hero-details">
           <div class="detail-item">
-            <span class="detail-val">5+</span>
+            <span class="detail-val">20+</span>
             <span class="detail-lab">Projects Completed</span>
           </div>
           <div class="detail-item">
@@ -91,7 +91,7 @@
   <section id="about">
     <div class="container fade-in">
       <h2>About Me</h2>
-      <p id="about-bio-display">I am Durjoy Datta, a passionate Computer Science and Engineering student (30th Batch) at
+      <p id="about-bio-display">I am Durjoy Datta, a passionate Computer Science and Engineering student at
         Feni University.
         Currently in my 3rd year, I am deeply interested in mobile app development, Artificial Intelligence, and
         problem-solving techniques.
@@ -115,13 +115,40 @@
       <h2>Expertise</h2>
       <div class="skills-grid" id="skills-container">
         <!-- Will be populated by Firebase -->
-        <div class="skill-card"><i class="fab fa-flutter"></i>
+        <div class="skill-card">
+          <div class="skill-icons">
+            <i class="fab fa-flutter" title="Flutter"></i>
+            <i class="fab fa-dart-lang" title="Dart"></i>
+          </div>
           <h3>Flutter & Dart</h3>
         </div>
-        <div class="skill-card"><i class="fab fa-python"></i>
+        <div class="skill-card">
+          <div class="skill-icons">
+            <i class="fab fa-python" title="Python"></i>
+          </div>
           <h3>Python</h3>
         </div>
-        <div class="skill-card"><i class="fas fa-database"></i>
+        <div class="skill-card">
+          <div class="skill-icons">
+            <svg viewBox="0 0 128 128" role="img" aria-label="C Programming">
+              <title>C Programming</title>
+              <path
+                d="M117.5 33.5l.3-.2c-.6-1.1-1.5-2.1-2.4-2.6l-48.3-27.8c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7L12.6 30.7c-1.7 1-2.9 3.5-2.9 5.5v55.7c0 1.1.2 2.3.9 3.4l-.2.2c.5.9 1.2 1.7 2 2.2l48.4 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48.3-27.9c1.7-1 2.9-3.5 2.9-5.5V36.1c0-.9-.2-1.8-.7-2.6zM64 95.3c-17.3 0-31.3-14-31.3-31.3s14-31.3 31.3-31.3c11.1 0 21.3 5.9 26.9 15.4l-13.5 7.8c-2.8-4.8-7.9-7.7-13.4-7.7-8.6 0-15.6 7-15.6 15.6s7 15.6 15.6 15.6c5.6 0 10.7-3 13.5-7.8l13.5 7.8c-5.6 9.6-15.8 15.6-27 15.6z" />
+            </svg>
+          </div>
+          <h3>C Programming</h3>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icons">
+            <i class="fab fa-java" title="java"></i>
+          </div>
+          <h3>Java</h3>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icons">
+            <i class="fas fa-database" title="SQL"></i>
+            <i class="fas fa-fire" title="Firebase"></i>
+          </div>
           <h3>SQL & Firebase</h3>
         </div>
         <div class="skill-card"><i class="fas fa-brain"></i>
@@ -130,7 +157,11 @@
         <div class="skill-card"><i class="fas fa-code"></i>
           <h3>DSA</h3>
         </div>
-        <div class="skill-card"><i class="fab fa-git-alt"></i>
+        <div class="skill-card">
+          <div class="skill-icons">
+            <i class="fab fa-git-alt" title="Git"></i>
+            <i class="fab fa-github" title="GitHub"></i>
+          </div>
           <h3>Git & GitHub</h3>
         </div>
       </div>
@@ -150,26 +181,60 @@
       <div class="projects-grid" id="projects-container">
         <!-- Will be populated by Firebase -->
         <div class="project-card">
-          <img src="https://images.unsplash.com/photo-1576091160550-217359f4ecf8?q=80&w=800&auto=format"
-            alt="Healthcare Platform" class="project-img">
+          <img src="image/Smart Care.webp" alt="Smart Care" class="project-img"
+            style="object-fit: contain; background: #ffffff; padding: 1rem;">
           <div class="project-info">
             <div class="status-badge">
               <div class="status-dot"></div> Live Cloud
             </div>
-            <h3>Healthcare Service Platform</h3>
-            <p>Multi-user healthcare app with real-time tracking, secure payments, booking system for patients, doctors,
-              pharmacy & ambulance.</p>
+            <h3>Smart Care</h3>
+            <p>Smart Care delivers healthcare services in Sylhet, Bangladesh, making it simple for British Bangladeshis
+              to care for family and friends remotely just contact us, and we'll handle the rest.</p>
             <div class="tags">
               <span class="tag">Flutter</span>
-              <span class="tag">Firebase</span>
               <span class="tag">Multi-user</span>
+            </div>
+            <div class="project-links">
+              <a href="https://play.google.com/store/apps/details?id=com.agamilabs.smartcare" target="_blank"
+                rel="noopener noreferrer" class="project-link">
+                <i class="fas fa-external-link-alt"></i> Live Project
+              </a>
+              <a href="https://github.com/Durjoydattaprantho" target="_blank" rel="noopener noreferrer"
+                class="project-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
             </div>
           </div>
         </div>
 
         <div class="project-card">
-          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format"
-            alt="Student Management" class="project-img">
+          <img src="image/shortify.png" alt="Shortify" class="project-img"
+            style="object-fit: contain; background: #ffffff; padding: 1rem;">
+          <div class="project-info">
+            <div class="status-badge">
+              <div class="status-dot"></div> Live Cloud
+            </div>
+            <h3>Shortify</h3>
+            <p>Fast and clean URL shortener web application for turning long links into short, shareable URLs.</p>
+            <div class="tags">
+              <span class="tag">Web</span>
+              <span class="tag">URL Shortener</span>
+            </div>
+            <div class="project-links">
+              <a href="https://durjoydattaprantho.github.io/Shortify/" target="_blank" rel="noopener noreferrer"
+                class="project-link">
+                <i class="fas fa-external-link-alt"></i> Live Project
+              </a>
+              <a href="https://github.com/Durjoydattaprantho/Shortify" target="_blank" rel="noopener noreferrer"
+                class="project-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="image/smy.png" alt="Student Management" class="project-img">
           <div class="project-info">
             <div class="status-badge" style="color:#38bdf8">
               <div class="status-dot" style="background:#38bdf8"></div> Local Data
@@ -180,10 +245,47 @@
               <span class="tag">Flutter</span>
               <span class="tag">SQLite</span>
             </div>
+            <div class="project-links">
+              <a href="https://github.com/Durjoydattaprantho/ml_student_management-" target="_blank"
+                rel="noopener noreferrer" class="project-link">
+                <i class="fas fa-external-link-alt"></i> Live Project
+              </a>
+              <a href="https://github.com/Durjoydattaprantho/ml_student_management-" target="_blank"
+                rel="noopener noreferrer" class="project-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
           </div>
         </div>
 
         <div class="project-card">
+          <img src="image/ai.png" alt="AI quiz" class="project-img"
+            style="object-fit: contain; background: #ffffff; padding: 1rem;">
+          <div class="project-info">
+            <div class="status-badge">
+              <div class="status-dot"></div> Live Cloud
+            </div>
+            <h3>AI quiz</h3>
+            <p>quiz system </p>
+            <div class="tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Multi-user</span>
+            </div>
+            <div class="project-links">
+              <a href="https://project-ml-73461.web.app/" target="_blank" rel="noopener noreferrer"
+                class="project-link">
+                <i class="fas fa-external-link-alt"></i> Live Project
+              </a>
+              <a href="https://github.com/Durjoydattaprantho/ml_project" target="_blank" rel="noopener noreferrer"
+                class="project-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="project-card">
           <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=800&auto=format"
             alt="Map Algorithms" class="project-img">
           <div class="project-info">
@@ -198,7 +300,7 @@
               <span class="tag">Algorithms</span>
             </div>
           </div>
-        </div>
+        </div> -->
       </div>
     </div>
   </section>
@@ -209,6 +311,8 @@
       <h2>Academic Knowledge</h2>
       <div class="list-style academic-list">
         <ul id="academic-container">
+          <li><i class="fas fa-check-circle"></i>Basic Computing</li>
+          <li><i class="fas fa-check-circle"></i>Programming Knowledge on C and Java</li>
           <li><i class="fas fa-check-circle"></i>Artificial Intelligence</li>
           <li><i class="fas fa-check-circle"></i>Database Systems</li>
         </ul>
@@ -222,8 +326,9 @@
       <h2>Achievements & Activities</h2>
       <div class="list-style activities-list">
         <ul id="achievements-container">
-          <li><i class="fas fa-trophy"></i>Graphics Designer Internship Applicant – YUNet</li>
-          <li><i class="fas fa-users"></i>Event Organizer – CSE Association, Feni University</li>
+          <li><i class="fas fa-trophy"></i>Campus Coordinator of the year - 2025 – YUNet</li>
+          <li><i class="fas fa-trophy"></i>Campus Coordinator the Quarter in Three time – YUNet</li>
+          <li><i class="fas fa-users"></i>Event Organizer CSE Fest - 2026 – CSE Association, Feni University</li>
         </ul>
       </div>
     </div>
@@ -297,9 +402,9 @@
 
         </div>
         <div class="cert-card">
-          <img src="image/CX 39 certificates.jpg" alt="Cereer X competition Certificate" class="cert-img">
+          <img src="image/CX 39 certificates.jpg" alt="Career X Competition Certificate" class="cert-img">
           <div class="cert-info">
-            <h3>Cereer X competition Certificate</h3>
+            <h3>Career X Competition Certificate</h3>
             <p>Google • Issued: Feb 2025</p>
           </div>
         </div>
