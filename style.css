@@ -175,6 +175,26 @@ nav a:hover {
     color: var(--primary);
 }
 
+.nav-toggle {
+    display: none;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--glass-border);
+    color: var(--text-main);
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s;
+}
+
+.nav-toggle:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
 /* Hero Section */
 #home {
     min-height: 100vh;
@@ -406,6 +426,12 @@ section h2 {
 .container {
     max-width: 1200px;
     margin: 0 auto;
+}
+
+/* About */
+#about p {
+    text-align: justify;
+    text-justify: inter-word;
 }
 
 /* Skills */
@@ -766,18 +792,129 @@ footer {
 }
 
 @media (max-width: 1024px) {
+    nav {
+        padding: 1rem 5%;
+    }
+
+    nav ul {
+        gap: 1.25rem;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-details,
+    .hero-btns,
+    .social-links {
+        justify-content: center;
+    }
+
+    .hero-text h1 {
+        font-size: 3.1rem;
+    }
+
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 768px) {
-    .hero-content h1 {
-        font-size: 3rem;
+    .nav-toggle {
+        display: flex;
     }
 
     nav ul {
         display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background: rgba(15, 23, 42, 0.97);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--glass-border);
+        padding: 0.75rem 5%;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 0.75rem 0;
+        font-size: 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    nav ul li:last-child a {
+        border-bottom: none;
+    }
+
+    #home {
+        min-height: auto;
+        padding-top: 96px;
+        padding-bottom: 3.5rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2.35rem;
+        letter-spacing: -0.5px;
+    }
+
+    .hero-text h3 {
+        font-size: 1.2rem;
+    }
+
+    .hero-desc {
+        font-size: 1rem;
+    }
+
+    .hero-details {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        margin-bottom: 2rem;
+    }
+
+    .hero-btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.9rem;
+    }
+
+    .profile-image-container {
+        width: 240px;
+        height: 240px;
+    }
+
+    .floating-badge {
+        padding: 0.55rem 0.9rem;
+        font-size: 0.8rem;
+    }
+
+    .badge-1 {
+        left: -4%;
+    }
+
+    .badge-2 {
+        right: -4%;
     }
 
     section {
@@ -786,6 +923,23 @@ footer {
 }
 
 @media (max-width: 480px) {
+    nav .logo {
+        font-size: 1.25rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .detail-val {
+        font-size: 1.5rem;
+    }
+
+    .profile-image-container {
+        width: 200px;
+        height: 200px;
+    }
+
     .skills-grid {
         grid-template-columns: 1fr;
     }
