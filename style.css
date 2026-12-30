@@ -411,7 +411,7 @@ section h2 {
 /* Skills */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 2rem;
 }
 
@@ -765,6 +765,12 @@ footer {
     color: var(--text-muted);
 }
 
+@media (max-width: 1024px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 768px) {
     .hero-content h1 {
         font-size: 3rem;
@@ -776,5 +782,11 @@ footer {
 
     section {
         padding: 4rem 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
     }
 }
